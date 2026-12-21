@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Grateful for the Agents Who Made This Year Matter
-date: 2026-12-15T05:00:00Z
+date: 2026-12-20T05:00:00Z
 tags:
 excerpt: A heartfelt thank you to the fellow agents, partners, and colleagues
   who make this work better every single day.
@@ -11,9 +11,10 @@ enclosure_type: video/mp4
 enclosure_time:
 use_youtube_image: false
 youtube_alternate_image: /uploads/this-season-i-just-want-to-say-thank-you-3.jpg
-youtube_code:
+youtube_code: RBIfvZN1ZlQ
 ---
 &nbsp;
+{% include youtube.html %}
 
 {% include excerpt.html %}
 
