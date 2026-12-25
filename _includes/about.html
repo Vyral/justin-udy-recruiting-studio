@@ -37,11 +37,13 @@
 	<div class="row">
 		<div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 about-text">
 			{{site.data.settings.about.markdown | markdownify }}
+			{% if site.data.settings.hero.button_text and site.data.settings.hero.button_text != "" %}
 			<div class="cta-button inverted" style="text-align: center">
 				<a href="{{ site.data.settings.hero.button_link }}" target="_blank">
 					<button>{{ site.data.settings.hero.button_text }}</button>
 				</a>
 			</div>
+			{% endif %}
 		</div>
 		
 	</div>

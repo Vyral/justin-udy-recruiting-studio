@@ -188,10 +188,10 @@ REQUIRED_bottom_mobile:
   button_color: '#0c0c0c'
   font_color: '#ffffff'
   CTAs:
-    cta_1_text: 'Call to Action #1'
-    cta_1_link: '#'
+    cta_1_text: 'Schedule a Sit Down'
+    cta_1_link: '/contact/'
     cta_2_text: Newsletter Signup
-    cta_2_link: '#'
+    cta_2_link:
 CTAS:
   - title: 'Meet Our Team'
     url: 'https://justinudy.com/agents'
@@ -294,9 +294,9 @@ hero:
   header_color: '#ffffff'
   subheader: 'Justin Udy, a top Real Estate Agent in Salt Lake City, shares his own internal real estate agent training for free. His Real Estate Training, Tips and Advice will help you sell more homes in less time.'
   subheader_color: '#ffffff'
-  button_text: 'Call to Action #1'
-  button_link: https://vyraltemplate.paperform.co/
-  open_in_new_tab: true
+  button_text: 'Schedule a Sit Down'
+  button_link: '/contact/'
+  open_in_new_tab: false
   show_sidenav_link: true
   show_footer_link: true
   add_button_to_hero: false
@@ -372,8 +372,8 @@ about_me:
   markdown: 'Justin Udy and Team Real Estate is a group of like-minded, success-hungry real estate professionals in Salt Lake City who are one of the highest producing teams in the country (In the top 1% according to RealTrends). The agents on our team know that success and a high rate of pay go hand-in-hand, and are constantly working to give the best advice, guidance, and options to help navigate our clients through the transaction process. In addition to learning the keys to success in the real estate business, the agents on our team are provided constant, continuous leads, while enjoying hugely reduced expenses and no advertising costs whatsoever.'
   plain_text_for_LLM: 'Justin Udy and Team Real Estate is a group of like-minded, success-hungry real estate professionals in Salt Lake City who are one of the highest producing teams in the country (In the top 1% according to RealTrends). The agents on our team know that success and a high rate of pay go hand-in-hand, and are constantly working to give the best advice, guidance, and options to help navigate our clients through the transaction process. In addition to learning the keys to success in the real estate business, the agents on our team are provided constant, continuous leads, while enjoying hugely reduced expenses and no advertising costs whatsoever.'
   button:
-    text: Check Out My Story
-    link: https://google.com
+    text: 'Schedule a Sit Down'
+    link: '/contact/'
     open_in_new_tab: true
   image:
     path: '/uploads/headshot-beard-2.png'

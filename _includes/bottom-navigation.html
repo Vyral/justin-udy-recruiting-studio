@@ -1,17 +1,27 @@
-<nav id="bottom-cta" class="bottom-cta">
+{% comment %} A button without a text or a link is left out. {% endcomment %}
+{% assign bar = site.data.settings.REQUIRED_bottom_mobile.CTAs %}
+{% assign show_1 = false %}{% if bar.cta_1_text and bar.cta_1_text != "" and bar.cta_1_link and bar.cta_1_link != "" %}{% assign show_1 = true %}{% endif %}
+{% assign show_2 = false %}{% if bar.cta_2_text and bar.cta_2_text != "" and bar.cta_2_link and bar.cta_2_link != "" %}{% assign show_2 = true %}{% endif %}
+<nav id="bottom-cta" class="bottom-cta{% unless show_1 or show_2 %} call-only{% endunless %}">
   <div class="close-button" onclick="closeButtonNav()">x</div>
   <div class="bottom-cta-container">
     <a class="phone-container" href="tel:{{ site.data.settings.client.phone_e164 }}">
       <p>CALL</p>
       <i class="fa-solid fa-phone"></i>
     </a>
+    {% if show_1 or show_2 %}
     <div class="cta-container">
+      {% if show_1 %}
       <a class="cta" href="{{ site.data.settings.REQUIRED_bottom_mobile.CTAs.cta_1_link }}">
         <p>{{ site.data.settings.REQUIRED_bottom_mobile.CTAs.cta_1_text }}</p>
       </a>
+      {% endif %}
+      {% if show_2 %}
       <a class="cta" href="{{ site.data.settings.REQUIRED_bottom_mobile.CTAs.cta_2_link }}">
         <p>{{ site.data.settings.REQUIRED_bottom_mobile.CTAs.cta_2_text }}</p>
       </a>
+      {% endif %}
     </div>
+    {% endif %}
   </div>
 </nav>

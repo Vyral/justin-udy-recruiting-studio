@@ -12,6 +12,8 @@
         </li>
 
         {% for item in site.data.settings.sidebar_CTAs %}
+        {% assign box = item.title | append: item.text | append: item.button_text | strip %}
+        {% if box != "" %}
         <li>
             <p>
                 <strong>{{ item.title }}.</strong> {{ item.text }}. 
@@ -20,6 +22,7 @@
                 </a>
             </p>
         </li>
+        {% endif %}
         {% endfor %}
     </ul>
 

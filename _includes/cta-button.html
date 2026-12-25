@@ -1,3 +1,4 @@
+{% if site.data.settings.hero.button_text and site.data.settings.hero.button_text != "" %}
 <div class="cta-button">
 
   {% if site.data.settings.hero.open_in_new_tab == true %}
@@ -9,3 +10,4 @@
     <button>{{ site.data.settings.hero.button_text }}</button>
   </a>
 </div>
+{% endif %}

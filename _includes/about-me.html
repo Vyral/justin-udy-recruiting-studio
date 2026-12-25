@@ -12,6 +12,7 @@
 					<h2>{{site.data.settings.about_me.headline}}</h2>
 					<h3>{{site.data.settings.about_me.subheadline}}</h3>
 					{{site.data.settings.about_me.markdown | markdownify }}
+					{% if site.data.settings.about_me.button.text and site.data.settings.about_me.button.text != "" %}
 					<div class="cta-button">
 
 						{% if site.data.settings.about_me.button.open_in_new_tab %}
@@ -24,6 +25,7 @@
 							<button>{{ site.data.settings.about_me.button.text }}</button>
 						</a>
 					</div>
+					{% endif %}
 				</div>
 				<div class="about-me-image">
 					<div class="about-me-image-container">

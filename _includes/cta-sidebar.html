@@ -1,4 +1,6 @@
 {% for item in site.data.settings.sidebar_CTAs %}
+{% assign box = item.title | append: item.text | append: item.button_text | strip %}
+{% if box != "" %}
 <div class="cta-card">
 
   {% if item.video.enabled == true %}
@@ -16,6 +18,7 @@
   <div class="cta-text-container">
     <div class="cta-title">{{ item.title }}</div>
     <div class="cta-text">{{ item.text }}</div>
+    {% if item.button_text and item.button_text != "" %}
     <div class="cta-new-button">
 
       {% if item.open_in_new_tab == true %}
@@ -25,6 +28,8 @@
       {% endif %}
 
     </div>
+    {% endif %}
   </div>
 </div>
+{% endif %}
 {% endfor %}

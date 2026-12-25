@@ -33,14 +33,14 @@
 
 		<a href="{{ site.baseurl }}/" aria-label="Home">Home</a>
 
-		{% if site.data.settings.hero.show_sidenav_link %}
+		{% if site.data.settings.hero.show_sidenav_link and site.data.settings.hero.button_text and site.data.settings.hero.button_text != "" %}
 		<a href="{{ site.data.settings.hero.button_link }}" aria-label="{{ site.data.settings.hero.button_text }}" target="_blank">{{
 			site.data.settings.hero.button_text }}</a>
 		{% endif %}
 
 
 		{% for item in site.data.settings.sidebar_CTAs %}
-		{% if item.show_sidenav_link %}
+		{% if item.show_sidenav_link and item.title and item.title != "" %}
 		<a href="{{ site.baseurl }}{{ item.url }}" aria-label="{{ item.title }}" target="_blank">{{ item.title }}</a>
 		{% endif %}
 		{% endfor %}

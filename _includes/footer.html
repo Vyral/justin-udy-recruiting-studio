@@ -9,7 +9,7 @@
 				</a>
 			</div>
 
-			{% if site.data.settings.hero.show_footer_link %}
+			{% if site.data.settings.hero.show_footer_link and site.data.settings.hero.button_text and site.data.settings.hero.button_text != "" %}
 			<div class="link">
 				<a href="{{ site.data.settings.hero.button_link }}"
 					aria-label="{{ site.data.settings.hero.button_text }}" target="_blank">
@@ -19,7 +19,7 @@
 			{% endif %}
 
 			{% for item in site.data.settings.sidebar_CTAs %}
-			{% if item.show_footer_link %}
+			{% if item.show_footer_link and item.title and item.title != "" %}
 			<div class="link">
 				<a href="{{ site.baseurl }}{{ item.url}}" aria-label="{{ item.title }}" target="_blank">
 					<p>{{ item.title}}</p>

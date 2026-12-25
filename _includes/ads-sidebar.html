@@ -18,9 +18,11 @@
   <div class="ad-text-container">
     <div class="ad-title">{{ item.title }}</div>
     <div class="ad-text">{{ item.text }}</div>
+    {% if item.button_text and item.button_text != "" %}
     <div class="ad-new-button">
       <a href="{{ item.url }}" target="_blank">{{ item.button_text }}</a>
     </div>
+    {% endif %}
     <div class="subtext">
         <span>{{ site.data.settings.sidebar_ads.settings.subtext }}</span>
     </div>
