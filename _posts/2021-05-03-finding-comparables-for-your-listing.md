@@ -6,6 +6,8 @@ tags:
   - Transaction Management
   - Listing Presentation
 excerpt: Here’s how we find the right comparables for all our listings.
+publish_as_a_podcast: true
+episode_description: Here’s how we find the right comparables for all our listings.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Finding+Comparables+for+Your+Listing.mp4
 pullquote: 'If we prepare the property well, we set the highest comp in the area.'

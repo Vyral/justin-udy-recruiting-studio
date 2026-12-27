@@ -1,6 +1,8 @@
 ---
 youtube_code: OU5HcZjHzv8
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'If you want to reach your 2018 goals, I recommend applying the 10% rule to three areas of your life: health, wealth, and relationships.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/January/Salt+Lake+City+Real+Estate+Agent-+How+the+10%2525+Rule+Impacts+3+Areas+of+Your+Life.mp4
 pullquote: In order to be productive at work, keep yourself in front of people.
 enclosure_type: video/mp4

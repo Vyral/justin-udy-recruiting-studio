@@ -9,6 +9,8 @@ tags:
   - Lead Generation
   - Listing Presentation
 excerpt: Here’s why time management is so important in this business.
+publish_as_a_podcast: true
+episode_description: Here’s why time management is so important in this business.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+Whats+the+Foundation+of+Your+Business_.mp4
 pullquote: A consistent schedule will create consistent business.

@@ -7,6 +7,8 @@ tags:
   - Listing Presentation
   - Transaction Management
 excerpt: Find success in our busy real estate market with these three tips.
+publish_as_a_podcast: true
+episode_description: Find success in our busy real estate market with these three tips.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+How+Can+I+Be+Successful+in+Todays+Market_.mp4
 pullquote: 'If we’re not prospecting, we’re never going to maximize our value.'

@@ -7,6 +7,8 @@ tags:
     - Buyer Prospects
     - Reviews and Referrals
 excerpt: Here’s a simple investment strategy you can use to build wealth.
+publish_as_a_podcast: true
+episode_description: Here’s a simple investment strategy you can use to build wealth.
 enclosure: >-
     https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Why+Investments+Matter+in+Real+Estate.mp4
 pullquote: >-

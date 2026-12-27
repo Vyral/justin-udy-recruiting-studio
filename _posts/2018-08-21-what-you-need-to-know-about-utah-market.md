@@ -1,6 +1,8 @@
 ---
 youtube_code: jQVmCXcDkZw
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'What is happening in our Utah Market? Today I am going to look at it with you.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/August/Salt+Lake+City+Real+Estate+Agent-+What+You+Need+to+Know+About+the+Utah+Market.mp4
 pullquote: If you are selling a home, affordability changes the number of people that can buy your home.
 enclosure_type: video/mp4

@@ -5,6 +5,8 @@ date: 2019-09-13 20:46:16
 tags:
   - Lead Generation
 excerpt: 'If you want to be successful in real estate, innovative marketing is key.'
+publish_as_a_podcast: true
+episode_description: 'If you want to be successful in real estate, innovative marketing is key.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/September/Real+Estate+Marketing+Innovations.mp4
 pullquote: 'When you market your business, you’re marketing yourself.'

@@ -9,6 +9,8 @@ tags:
   - Lead Generation
   - Reviews and Referrals
 excerpt: This is what you need to know to become a true market expert.
+publish_as_a_podcast: true
+episode_description: This is what you need to know to become a true market expert.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q_+How+Do+You+Become+a+Market+Expert_.mp4
 pullquote: >-

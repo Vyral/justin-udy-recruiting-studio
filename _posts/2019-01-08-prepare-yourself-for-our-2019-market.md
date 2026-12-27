@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   There’s a shift happening in our market, and I have a few tips that will help
   you keep your business moving forward in 2019.
+publish_as_a_podcast: true
+episode_description: >-
+  There’s a shift happening in our market, and I have a few tips that will help
+  you keep your business moving forward in 2019.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/December/Salt+Lake+City+Real+Estate+Agent-+Prepare+Yourself+for+Our+2019+Market.mp4
 pullquote: 'When we start seeing these changes, we know there’s a bigger change happening.'

@@ -6,6 +6,8 @@ tags:
   - Listing Presentation
   - Transaction Management
 excerpt: Here’s how a staging success plan can help your clients prepare their homes.
+publish_as_a_podcast: true
+episode_description: Here’s how a staging success plan can help your clients prepare their homes.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Staging+Success+Plans_+How+Agents+Can+Help+Sellers+Win.mp4
 pullquote: >-

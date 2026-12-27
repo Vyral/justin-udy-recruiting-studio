@@ -1,6 +1,8 @@
 ---
 youtube_code: XXB-aV6-Apw
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'When it comes to real estate, there’s a huge difference between full-time and part-time professionals. Let me explain why.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2017/December/Salt+Lake+City+Real+Estate+Agent-+Full-Service+vs.+Limited+Service-+Which+Is+Better%253F.mp4
 pullquote: Full-service agents and limited-service agents are worlds apart.
 enclosure_type: video/mp4

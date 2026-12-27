@@ -7,6 +7,8 @@ tags:
   - Buyer Prospects
   - Lead Conversion
 excerpt: 'In our ever-changing economy, there are five things that you need to be doing.'
+publish_as_a_podcast: true
+episode_description: 'In our ever-changing economy, there are five things that you need to be doing.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/How+to+Adapt+to+Our+Changing+Market.mp4
 pullquote: >-

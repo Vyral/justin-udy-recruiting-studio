@@ -5,6 +5,8 @@ date: 2019-12-02 17:27:00
 tags:
   - Transaction Management
 excerpt: 'By outlining your SMART goals now, you’ll have your best year yet in 2020.'
+publish_as_a_podcast: true
+episode_description: 'By outlining your SMART goals now, you’ll have your best year yet in 2020.'
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/December/How+to+Make+2020+Your+Best+Year+Yet.mp4
 pullquote:

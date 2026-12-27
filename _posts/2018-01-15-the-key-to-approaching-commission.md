@@ -1,6 +1,8 @@
 ---
 youtube_code: pLtqht8VjL8
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'The standard 3% commission is just a little too much for some home sellers to handle at first. Here’s a fresh approach to the situation that will increase your odds of getting your standard commission.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/January/Salt+Lake+City+Real+Estate+Agent-+The+Key+to+Approaching+Commission+Disputes.mp4
 pullquote: Show them you’re worth your commission.
 enclosure_type: video/mp4

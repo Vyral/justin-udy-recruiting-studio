@@ -6,6 +6,8 @@ tags:
   - Buyer Prospects
   - Lead Generation
 excerpt: How you can create more business through repeat client referrals.
+publish_as_a_podcast: true
+episode_description: How you can create more business through repeat client referrals.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/3+Tips+To+Attract+More+Clients.mp4
 pullquote:

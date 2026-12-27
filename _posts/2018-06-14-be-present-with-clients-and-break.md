@@ -1,6 +1,8 @@
 ---
 youtube_code: ylquHrerY_8
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Do you want to break through to the next level and bring in more business? Today I have three important tips on how to do so.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/June/Salt+Lake+City+Real+Estate+Agent-+Be+Present+With+Clients+and+Break+Through+to+the+Next+Level.mp4
 pullquote: Be expressive and show passion as you speak, because this will help show them that you are a person they can trust.
 enclosure_type: video/mp4

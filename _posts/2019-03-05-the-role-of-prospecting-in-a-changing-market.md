@@ -8,6 +8,10 @@ tags:
 excerpt: >-
   Today I’ll discuss how you can take your success to new heights with a
   strategy centered around highly strategic prospecting.
+publish_as_a_podcast: true
+episode_description: >-
+  Today I’ll discuss how you can take your success to new heights with a
+  strategy centered around highly strategic prospecting.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2019/March/Salt+Lake+City+Real+Estate+Agent-+The+Role+of+Prospecting+in+a+Changing+Market.mp4
 pullquote: 'There’s a succinct phrase to consider: A closed mouth will never get fed.'

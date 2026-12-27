@@ -10,6 +10,10 @@ tags:
 excerpt: >-
   Today I’m going to explain why everything you do should be done with a
   positive mindset for a successful business.
+publish_as_a_podcast: true
+episode_description: >-
+  Today I’m going to explain why everything you do should be done with a
+  positive mindset for a successful business.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/November/How+Is+Your+Mindset_.mp4
 pullquote: You need to think about what you can do to conquer a negative mentality.

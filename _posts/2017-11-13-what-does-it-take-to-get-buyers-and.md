@@ -1,6 +1,8 @@
 ---
 youtube_code: b5LcNzbgvkE
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'When you’re coming from a point of value and trying to help your clients, you may run into some difficulties if they have personal barriers against moving on. Sometimes, you need to give your clients real data to help get them to the next step.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2017/November/Salt+Lake+City+Real+Estate+Agent-+What+Does+It+Take+to+Get+Buyers+and+Sellers+to+the+Next+Step%253F.mp4
 pullquote: The best deal for your client might be the one right in front of them.
 enclosure_type: video/mp4

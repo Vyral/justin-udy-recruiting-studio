@@ -8,6 +8,11 @@ excerpt: >-
   Today I’d like to recommend three books from my personal library that have had
   a massive impact on my life and career. Find out what they are in this quick
   message.
+publish_as_a_podcast: true
+episode_description: >-
+  Today I’d like to recommend three books from my personal library that have had
+  a massive impact on my life and career. Find out what they are in this quick
+  message.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/August/The+Top+3+Books+Every+Agent+Should+Read.mp4
 pullquote: 'To be a successful agent, you must find your niche and stick to it.'

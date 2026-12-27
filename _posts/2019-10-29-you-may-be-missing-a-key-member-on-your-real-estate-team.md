@@ -6,6 +6,10 @@ tags:
 excerpt: >-
   How will a closing coordinator create leverage an opportunity in your
   business? Find out today.
+publish_as_a_podcast: true
+episode_description: >-
+  How will a closing coordinator create leverage an opportunity in your
+  business? Find out today.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/September/You+May+Be+Missing+a+Key+Member+on+Your+Real+Estate+Team.mp4
 pullquote: >-

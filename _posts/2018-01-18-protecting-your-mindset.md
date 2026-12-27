@@ -1,6 +1,8 @@
 ---
 youtube_code: D3YbgSIN0ZY
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Today I’d like to give you some advice about what things it will take for you to reach the highest levels of the real estate industry.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/January/Salt+Lake+City+Real+Estate+Agent-+Protecting+Your+Mindset.mp4
 pullquote: You can’t stand by the fire and ask it to give you heat if you haven’t thrown in the wood.
 enclosure_type: video/mp4

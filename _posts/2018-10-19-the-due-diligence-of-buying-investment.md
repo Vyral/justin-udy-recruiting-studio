@@ -1,6 +1,8 @@
 ---
 youtube_code: aEV0P-qTu0Q
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Investment properties are good for your business, but there are a few things you need to know about a property before buying it.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/October/Salt+Lake+City+Real+Estate+Agent-+The+Due+Diligence+of+Buying+an+Investment+Property.mp4
 pullquote: When you invest in real estate, you can offer more value to your clients.
 enclosure_type: video/mp4

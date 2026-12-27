@@ -10,6 +10,10 @@ tags:
 excerpt: >-
   Today I’ll discuss the five functions of a business that you should always
   focus on in your real estate career.
+publish_as_a_podcast: true
+episode_description: >-
+  Today I’ll discuss the five functions of a business that you should always
+  focus on in your real estate career.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/August/5+Core+Aspects+of+a+Real+Estate+Career+to+Focus+On.mp4
 pullquote: >-

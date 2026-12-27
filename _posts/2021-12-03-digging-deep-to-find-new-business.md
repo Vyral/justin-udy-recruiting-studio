@@ -6,6 +6,8 @@ tags:
   - Buyer Prospects
   - Lead Generation
 excerpt: Here are some examples of how we use marketing to find new clients.
+publish_as_a_podcast: true
+episode_description: Here are some examples of how we use marketing to find new clients.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Digging+Deep+to+Find+New+Business.mp4
 pullquote: Mark the date on your calendar, come up with an idea, and then execute it.

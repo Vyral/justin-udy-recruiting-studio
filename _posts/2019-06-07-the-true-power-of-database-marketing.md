@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Despite the fact that it’s often overlooked, database marketing should be your
   chief priority in your business. Here’s why.
+publish_as_a_podcast: true
+episode_description: >-
+  Despite the fact that it’s often overlooked, database marketing should be your
+  chief priority in your business. Here’s why.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/June/Salt+Lake+City+Real+Estate+Agent-+The+True+Power+of+Database+Marketing.mp4
 pullquote: >-

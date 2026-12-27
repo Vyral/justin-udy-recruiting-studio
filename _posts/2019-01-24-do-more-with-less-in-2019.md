@@ -6,6 +6,10 @@ tags:
 excerpt: >-
   Our market is changing in 2019, and if you want to provide world-class service
   to your clients, you need to do more with less.
+publish_as_a_podcast: true
+episode_description: >-
+  Our market is changing in 2019, and if you want to provide world-class service
+  to your clients, you need to do more with less.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2019/January/Salt+Lake+City+Real+Estate+Agent-+Do+More+With+Less+in+2019.mp4
 pullquote: >-

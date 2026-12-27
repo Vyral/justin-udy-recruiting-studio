@@ -1,6 +1,8 @@
 ---
 youtube_code: J3jNvo8G4RA
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Recently, I was asked the question, “How do I get my client to change their mind about their time frame?” The answer comes down to understanding your client’s needs.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2017/December/Salt+Lake+City+Real+Estate+Agent-+What+Should+You+Do+If+Your+Client+Wants+to+Wait%253F.mp4
 pullquote: It all comes down to knowing the market and knowing your client.
 enclosure_type: video/mp4

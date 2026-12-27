@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   Are you attracting and accepting the right kinds of clients? Let’s discuss
   this today.
+publish_as_a_podcast: true
+episode_description: >-
+  Are you attracting and accepting the right kinds of clients? Let’s discuss
+  this today.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2019/July/Are+Bad+Clients+Causing+Your+Business+To+Stall_.mp4
 pullquote: >-

@@ -1,6 +1,8 @@
 ---
 youtube_code: qul6cSRFpxo
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'I’m excited to tell you about my podcast, which allows me to delve deeper into the topics that you want to learn about.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/February/Salt+Lake+City+Real+Estate+Agent-+Get+a+Deeper+Understanding+of+Real+Estate+with+My+Podcast+(1).mp4
 pullquote: In order to be productive at work, keep yourself in front of people.
 enclosure_type: video/mp4

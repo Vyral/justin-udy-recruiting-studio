@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   You don’t need talent or luck when you can set goals and keep yourself
   accountable. Here’s why.
+publish_as_a_podcast: true
+episode_description: >-
+  You don’t need talent or luck when you can set goals and keep yourself
+  accountable. Here’s why.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/November/Salt+Lake+City+Real+Estate+Agent-+3+Tips+for+Becoming+the+Top+Producer+in+Your+Office.mp4
 pullquote: Always be doing something that is growing your business in some way.

@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   These three tips will radically change your career as an agent. Here’s what to
   do.
+publish_as_a_podcast: true
+episode_description: >-
+  These three tips will radically change your career as an agent. Here’s what to
+  do.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2019/February/Salt+Lake+City+Real+Estate+Agent-+Agents-+Make+2019+Your+Best.mp4
 pullquote: >-

@@ -1,6 +1,8 @@
 ---
 youtube_code: rNwalLqkdP4
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'I have five tips to share with you that can help you survive the next market correction.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/March/Salt+Lake+City+Real+Estate+Agent-+5+Tips+to+Help+You+Survive+the+Next+Market+Shift.mp4
 pullquote: Prepare yourself so that you can outweigh the competition.
 enclosure_type: video/mp4

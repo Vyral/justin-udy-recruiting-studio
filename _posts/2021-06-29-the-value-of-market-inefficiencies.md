@@ -5,6 +5,8 @@ date: 2021-06-29 19:15:04
 tags:
   - Reviews and Referrals
 excerpt: Finding market inefficiencies is a great way to create a value-add.
+publish_as_a_podcast: true
+episode_description: Finding market inefficiencies is a great way to create a value-add.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/The+Value+of+Market+Inefficiencies.mp4
 pullquote: >-

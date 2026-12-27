@@ -1,6 +1,8 @@
 ---
 youtube_code: L67zG057Y2g
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'Today I have a list of the pros and cons of hiring a handyman to help you decide which is best for your situation.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/May/Salt+Lake+City+Real+Estate+Agent-+Hiring+a+Handyman+Instead+of+a+Contractor+The+Pros+and+Cons.mp4
 pullquote: You should choose the person who is going to do the best job for you.
 enclosure_type: video/mp4

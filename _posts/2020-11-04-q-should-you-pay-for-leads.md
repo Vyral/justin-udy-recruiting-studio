@@ -6,6 +6,8 @@ tags:
   - Lead Generation
   - Buyer Prospects
 excerpt: Here’s my advice for agents who are considering paying for their leads.
+publish_as_a_podcast: true
+episode_description: Here’s my advice for agents who are considering paying for their leads.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+Should+You+Pay+for+Leads_.mp4
 pullquote: You must stick to a schedule.

@@ -1,6 +1,8 @@
 ---
 youtube_code: aV9Q_8aJ92Y
 excerpt:
+publish_as_a_podcast: true
+episode_description: 'If you change the way you think, you could end up making more money. Today I will explain how.'
 enclosure: https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2018/May/Salt+Lake+City+Real+Estate+Agent-+Buy+into+What+You+Are+Doing.mp4
 pullquote: A property that has cash and continues to kick off cash whichever direction the market goes will create opportunity for you.
 enclosure_type: video/mp4

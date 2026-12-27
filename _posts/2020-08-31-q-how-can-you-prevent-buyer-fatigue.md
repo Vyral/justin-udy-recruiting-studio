@@ -6,6 +6,8 @@ tags:
   - Transaction Management
   - Lead Conversion
 excerpt: Here’s my best advice on how to help your buyers stay motivated.
+publish_as_a_podcast: true
+episode_description: Here’s my best advice on how to help your buyers stay motivated.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+How+Can+You+Prevent+Buyer+Fatigue_.mp4
 pullquote: >-

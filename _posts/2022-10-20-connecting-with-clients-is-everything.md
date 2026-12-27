@@ -4,6 +4,8 @@ title: Connecting With Clients Is Everything
 date: 2022-10-20 05:00:00
 tags:
 excerpt: 'How I try to build long-lasting relationships with my clients. '
+publish_as_a_podcast: true
+episode_description: 'How I try to build long-lasting relationships with my clients. '
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2022/Connecting+With+Clients+Is+Everything.mp4
 pullquote: >-

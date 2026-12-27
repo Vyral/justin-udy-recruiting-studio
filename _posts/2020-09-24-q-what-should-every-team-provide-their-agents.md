@@ -8,6 +8,8 @@ tags:
   - Lead Generation
   - Transaction Management
 excerpt: Here are the five things every team should be providing their agents.
+publish_as_a_podcast: true
+episode_description: Here are the five things every team should be providing their agents.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Q-+What+Should+Every+Team+Provide+Their+Agents_.mp4
 pullquote: 'We work very hard, we’re systematic, and we keep each other accountable.'

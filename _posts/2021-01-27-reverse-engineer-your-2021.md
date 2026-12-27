@@ -10,6 +10,8 @@ tags:
   - Listing Presentation
   - Reviews and Referrals
 excerpt: Here’s how to reverse-engineer your 2021 goals to ensure success.
+publish_as_a_podcast: true
+episode_description: Here’s how to reverse-engineer your 2021 goals to ensure success.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Reverse-Engineer+Your+2021.mp4
 pullquote: >-

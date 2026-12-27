@@ -6,6 +6,8 @@ tags:
   - Buyer Prospects
   - Transaction Management
 excerpt: This is how to create opportunities for yourself in real estate.
+publish_as_a_podcast: true
+episode_description: This is how to create opportunities for yourself in real estate.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Building+Wealth+in+Real+Estate.mp4
 pullquote:

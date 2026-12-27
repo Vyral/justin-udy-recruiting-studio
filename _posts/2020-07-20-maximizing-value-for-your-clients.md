@@ -8,6 +8,8 @@ tags:
   - Listing Presentation
   - Reviews and Referrals
 excerpt: Today I’m sharing some good practices for maximizing value for clients.
+publish_as_a_podcast: true
+episode_description: Today I’m sharing some good practices for maximizing value for clients.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2020/Maximizing+Value+for+Your+Clients.mp4
 pullquote: >-

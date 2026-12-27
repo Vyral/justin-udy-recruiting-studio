@@ -5,6 +5,8 @@ date: 2021-02-18 21:12:00
 tags:
   - Buyer Prospects
 excerpt: Here’s the difference between being a salesperson and a consultant.
+publish_as_a_podcast: true
+episode_description: Here’s the difference between being a salesperson and a consultant.
 enclosure: >-
   https://vyralmarketing.s3.amazonaws.com/Justin+Udy/Videos/2021/Salesperson+vs.+Consultant.mp4
 pullquote: >-

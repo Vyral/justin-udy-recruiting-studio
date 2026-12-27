@@ -7,6 +7,10 @@ tags:
 excerpt: >-
   In today’s video, we’ll explore the three chief reasons why many agents fail
   in their business.
+publish_as_a_podcast: true
+episode_description: >-
+  In today’s video, we’ll explore the three chief reasons why many agents fail
+  in their business.
 enclosure: >-
   https://s3.amazonaws.com/vyralmarketing/Justin+Udy/Videos/2019/March/Salt+Lake+City+Real+Estate+Agent-+3+Critical+Activities+to+be+a+Top+Producer.mp4
 pullquote: >-
